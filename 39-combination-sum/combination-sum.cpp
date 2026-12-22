@@ -10,7 +10,7 @@ public:
 
         for (int i = index; i < candidates.size(); i++) {
 
-            if (candidates[i] > target) continue;
+            if (candidates[i] > target) break;
 
             temp.push_back(candidates[i]);
 
